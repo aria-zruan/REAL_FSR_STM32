@@ -1,0 +1,8 @@
+.vscode
+build/*
+!build/*.elf
+!build/*.hex
+!build/*.bin
+.mxproject
+.DS_Store
+__pycache__
